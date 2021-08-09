@@ -11,7 +11,7 @@ UTC+07:00
 
 Block Age
 First Seen	April 21, 2021 8:58 PM UTC+07:00
-Block	[684357](https://explorer.bitcoin.com/bch/tx/89dfe2e1b6dc402050fc4f335034ded3a15ce7c1beeb14c9e825f293e3a71db0/)
+Block	[684357](https://explorer.bitcoin.com/bch/block/000000000000000003d0124eb49767692c41d4b9877bc8567e0b17bdf9f662b2/)
 
 SPLIT Height
 #684357 /  April 21, 2021 (3 months ago)
