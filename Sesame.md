@@ -8,9 +8,9 @@ SMS is being used as an Electronic Payment for a double-spending solution. It is
 
 SMS is considered as the lowest fee transaction and with the amount of over hundreds (116) of transaction per second (more than ten times of Bitcoin transaction speed).
 
-SMS is known as a Simple Peer-to-Peer Electronic Payment System to Use, as a Megical Double-Spending Solution, and a a Secure and Private Transaction Option for billions of people around the world.
+SMS is known as a Simple Peer-to-Peer Electronic Payment System to Use, as a Megical Double-Spending Solution, and as a Secure and Private Transaction Option for billions of people around the world.
 
-SMS:____________________________
+SMS:______________________________
 SIMPLE 👆  MAGICAL 💖  SECURE 👁️‍🗨️
 
 
