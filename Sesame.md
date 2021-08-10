@@ -24,6 +24,8 @@ SIMPLE 👆  MAGICAL 💖  SECURE 👁️‍🗨️
 
 
 Founder: Jean Wallet
+
 Made by: Belgium
+
 Technology-backened by:
 Switzerland - The USA - Russia - France
