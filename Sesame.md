@@ -21,3 +21,9 @@ SIMPLE 👆  MAGICAL 💖  SECURE 👁️‍🗨️
 [Make a "Request for some SMS"](https://sesamesms.slack.com/)
 
 [Join Developer Talk](https://gitter.im/SMSame/community/).
+
+
+Founder: Jean Wallet
+Made by: Belgium
+Technology-backened by:
+Switzerland - The USA - Russia - France
