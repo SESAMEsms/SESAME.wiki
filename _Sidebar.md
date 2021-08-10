@@ -1,4 +1,5 @@
 SESAME Coin
+![](http://tokens.bitcoin.com/32/dd5f27d66eaf0bfcede78b44153126bf9c1b56b64efed6718a2ae4c688dd806c.png)
 
 Name: Sesame
 Code: SMS
