@@ -1,5 +1,5 @@
 SESAME Coin
-![](http://tokens.bitcoin.com/32/dd5f27d66eaf0bfcede78b44153126b… http://tokens.bitcoin.com/64/dd5f27d66eaf0bfcede78b44153126b… http://tokens.bitcoin.com/128/dd5f27d66eaf0bfcede78b44153126…)
+
 Name: Sesame
 Code: SMS
 Precision: 10−8
